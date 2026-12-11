@@ -1,4 +1,3 @@
--- Values every server owner may want to change. Keep logic out of this file.
 Config = {
     -- The items (install/ has them for ox_inventory, qb-core and ESX).
     item = 'breathalyzer',
